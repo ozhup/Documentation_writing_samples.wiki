@@ -9,7 +9,8 @@ In this document, you may learn how to use the Stripe API to integrate with the 
 * [Sign in to your Stripe account](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#sign-in-to-your-stripe-account)
 * [Use one of the authentication methods to access the functionality](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#use-one-of-the-authentication-methods-to-access-the-functionality)
 * [Learn what API requests you can send](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#what-requests-you-can-send) 
-* Receive the API response
+* [Investigate what API responses you can get](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#what-responses-you-can-get)
+Use the functionality
 
 _Note:_ You can use the Stripe API in test mode, which doesn’t affect your live data or interact with the banking networks. The API key you use to authenticate the request determines whether the request is live mode or test mode.
 
@@ -19,9 +20,10 @@ _Note:_ The Stripe API doesn’t support bulk updates. You can work on only one 
 # Use one of the authentication methods to access the functionality 
 go there... do that... receive the secret key
 Stripe API supports the following types of the authentication (copy the info from the official docs)
+# Investigate functionality
 # Send requests and receive responses
 ## What requests you can send
 ## What responses you can get
-# Functionality
+
 As the developer using the Stripe API you can
 describe one particular functionality
