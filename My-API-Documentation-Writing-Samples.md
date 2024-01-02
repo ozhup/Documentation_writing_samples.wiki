@@ -1,4 +1,6 @@
 # Stripe API documentation
+This document sample provides instructions on how to view and retrieve the Stripe balance using the Stripe API capabilities.
+
 ## What is Stripe API and why do you need it
 ### How to access the Stripe API (register an account on the Stripe website
 ### How to authenticate to the Stripe API 
