@@ -11,11 +11,8 @@ In this document, you may learn how to use the Stripe API to integrate with the 
 * Send the API request 
 * Receive the API response
 
-You can use the Stripe API in test mode, which doesn’t affect your live data or interact with the banking networks. The API key you use to [authenticate](https://stripe.com/docs/api/authentication) the request determines whether the request is live mode or test mode.
-
-
-
-The Stripe API doesn’t support bulk updates. You can work on only one object per request.
+_Note:_ You can use the Stripe API in test mode, which doesn’t affect your live data or interact with the banking networks. The API key you use to [authenticate](https://stripe.com/docs/api/authentication) the request determines whether the request is live mode or test mode.
+_Note:_ The Stripe API doesn’t support bulk updates. You can work on only one object per request.
 
 
 # How to authenticate to the Stripe API 
