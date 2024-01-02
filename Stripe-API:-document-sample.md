@@ -8,9 +8,10 @@ The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Represent
 In this document, you may learn how to use the Stripe API to integrate with the Retrieve balance functionality. For that purpose, you need to:
 * [Sign in to your Stripe account](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#sign-in-to-your-stripe-account)
 * [Use one of the authentication methods to access the functionality](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#use-one-of-the-authentication-methods-to-access-the-functionality)
-* [Learn what API requests you can send](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#what-requests-you-can-send) 
-* [Investigate what API responses you can get](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#what-responses-you-can-get)
-Use the functionality
+* [Investigate the functionality](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#investigate-the-functionality)
+* [Send API request](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#what-requests-you-can-send) 
+* [Receive API responses](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#what-responses-you-can-get)
+
 
 _Note:_ You can use the Stripe API in test mode, which doesn’t affect your live data or interact with the banking networks. The API key you use to authenticate the request determines whether the request is live mode or test mode.
 
