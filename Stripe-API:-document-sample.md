@@ -7,7 +7,7 @@ The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Represent
 
 In this document, you may learn how to use the Stripe API to integrate with the Retrieve balance functionality. For that purpose, you need to:
 * [Sign in to your Stripe account](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#sign-in-to-your-stripe-account)
-* Use one of the authentication methods to access the functionality
+* [Use one of the authentication methods to access the functionality](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#use-one-of-the-authentication-methods-to-access-the-functionality)
 * Send the API request 
 * Receive the API response
 
