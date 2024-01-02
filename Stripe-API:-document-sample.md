@@ -6,7 +6,7 @@ This document sample provides instructions on how to view and retrieve the Strip
 The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer) that has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
 
 In this document, you may learn how to use the Stripe API to integrate with the Retrieve balance functionality. For that purpose, you need to:
-* [Sign in to your Stripe account] (#sign-in-to-your-stripe-account)
+* [Sign in to your Stripe account](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#sign-in-to-your-stripe-account)
 * Use one the authentication methods to access the functionality
 * Send the API request 
 * Receive the API response
