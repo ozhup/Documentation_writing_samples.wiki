@@ -20,7 +20,7 @@ _Note:_ The Stripe API doesn’t support bulk updates. You can work on only one 
 # Use one of the authentication methods to access the functionality 
 go there... do that... receive the secret key
 Stripe API supports the following types of the authentication (copy the info from the official docs)
-# Investigate functionality
+# Investigate the functionality
 # Send requests and receive responses
 ## What requests you can send
 ## What responses you can get
