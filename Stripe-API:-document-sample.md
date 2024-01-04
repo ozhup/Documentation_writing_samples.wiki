@@ -7,7 +7,7 @@ The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Represent
 
 In this document, you may learn how to use the Stripe API to integrate with the Retrieve balance functionality. For that purpose, you need to:
 * [Sign in to your Stripe account](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#sign-in-to-your-stripe-account)
-* [Use one of the authentication methods to access the functionality](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#use-one-of-the-authentication-methods-to-access-the-functionality)
+* [Get the API keys](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#use-one-of-the-authentication-methods-to-access-the-functionality)
 * [Investigate the functionality](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#investigate-the-functionality)
 * [Send API request](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#what-requests-you-can-send) 
 * [Receive API responses](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#what-responses-you-can-get)
@@ -24,9 +24,16 @@ If you already have your account, select the Log in button in the upper-left cor
 
 Note: You can begin using your Stripe account in test mode as soon as you create it. In test mode, you can simulate all of Stripe’s features without moving real money. To accept real payments, you need to first [activate](https://stripe.com/docs/payments/account/activate) your account.
 
-# Use one of the authentication methods to access the functionality 
-go there... do that... receive the secret key
-Stripe API supports the following types of the authentication (copy the info from the official docs)
+# Get the API keys 
+You can authenticate your request by using the Stripe [API keys](https://stripe.com/docs/keys). To get your key:
+1. Go to the [Stripe Dashboard](https://stripe.com/login?redirect=/account/apikeys)
+1. Type **API keys** in the search field at the top of the window. 
+1. Select **Developers > API keys**. The **API keys** page opens and you gain access to a **Publishable**, **Secret**, or **Restricted** key.  
+1. Choose the appropriate key by using the recommendation from the Stripe [API keys documentation](https://stripe.com/docs/keys).
+1. If you need to use the **Secret key**, select the **Reveal the key** button and click on the link to copy it.
+1. If you need to use the **Publishable** or the **Restricted** key, click on the corresponding link to copy it.
+
+
 # Investigate the functionality
 # Send requests and receive responses
 ## What requests you can send
