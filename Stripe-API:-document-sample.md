@@ -19,7 +19,7 @@ _Note:_ The Stripe API doesn’t support bulk updates. You can work on only one 
 
 # Sign in to your Stripe account
 To start using the Stripe API, you need to create or sign in to your account.
-If you don't have an account yet, open the Stripe website and select the Sign in button in the upper-right corner. Then point out your email and password in the corresponding fields and follow further instructions.
+If you don't have an account yet, open the Stripe website and select the **Sign in** button in the upper-right corner. Then point out your email and password in the corresponding fields and follow further instructions.
 If you already have your account, select the Log in button in the upper-left corner of the Stripe website.
 
 Note: You can begin using your Stripe account in test mode as soon as you create it. In test mode, you can simulate all of Stripe’s features without moving real money. To accept real payments, you need to first [activate](https://stripe.com/docs/payments/account/activate) your account.
@@ -32,12 +32,12 @@ You can authenticate your request by using the Stripe [API keys](https://stripe.
 1. Choose the appropriate key by using the recommendation from the Stripe [API keys documentation](https://stripe.com/docs/keys).
 1. If you need to use the **Secret key**, select the **Reveal the key** button and click on the link to copy it.
 1. If you need to use the **Publishable** or the **Restricted** key, click on the corresponding link to copy it.
-
-
 # Investigate the functionality
+The **Balance** functionality allows users to:
+* View the Stripe balance
+* Retrieve the Stripe balance and transaction history (charges, payouts, and so on).
+The available and pending amounts for each currency are broken down further by payment source types.
 # Send requests and receive responses
 ## What requests you can send
 ## What responses you can get
 
-As the developer using the Stripe API you can
-describe one particular functionality
