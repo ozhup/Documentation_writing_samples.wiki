@@ -68,7 +68,7 @@ In the API response you can view the balance state of the authenticated account.
 
 The example of the **successful response**:
 
-**Status code: 200**
+**Status code: 200 (OK)**
 
 `{`
  
@@ -277,7 +277,7 @@ The example of the **successful response**:
 
 The example of the **error response**:
 
-**Status code: 500**
+**Status code: 500 (Internal server error)**
 
 `{`
  
