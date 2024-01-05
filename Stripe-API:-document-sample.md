@@ -68,6 +68,8 @@ In the API response you can view the balance state of the authenticated account.
 
 The example of the **successful response**:
 
+**Status code: 200**
+
 `{`
  
 `"available": [`
