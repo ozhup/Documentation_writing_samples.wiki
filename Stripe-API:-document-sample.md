@@ -6,6 +6,7 @@ This document sample provides instructions on how to view and retrieve the Strip
 The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer) that has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
 
 In this document, you may learn how to use the Stripe API to integrate with the Retrieve balance functionality. For that purpose, you need to:
+
 * [Sign in to your Stripe account](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#sign-in-to-your-stripe-account)
 * [Get the API keys](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#use-one-of-the-authentication-methods-to-access-the-functionality)
 * [Investigate the functionality](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#investigate-the-functionality)
@@ -46,11 +47,228 @@ Method: `GET`
 Endpoint: `/v1/balance`
 
 Parameters:
-`available` (array of objects) — available funds that you can transfer or pay out automatically by Stripe.
-`pending` (array of objects) — funds that aren’t available in the balance yet.
-`object` (string) — the type of the object.
-`instant`_available (nullable array of objects) — funds that you can pay out using Instant Payouts.
-`issuing` (nullable object) — funds that you can spend on your Issue card.
-`livemode` (boolean) — has the value `true` if the object exists in live mode or the value `false` if the object exists in test mode..
-## What responses you can get
+* `available` (array of objects) — available funds that you can transfer or pay out automatically by Stripe.
+* `pending` (array of objects) — funds that aren’t available in the balance yet.
+* `object` (string) — the type of the object.
+* `instant`_available (nullable array of objects) — funds that you can pay out using Instant Payouts.
+* `issuing` (nullable object) — funds that you can spend on your Issue card.
+* `livemode` (boolean) — has the value `true` if the object exists in live mode or the value `false` if the object exists in test mode.
 
+**To retrieve the Stripe balance**, use the same authentication that was chosen to make the request. 
+
+For example:
+
+`GET/v1/balance` 
+
+`1  curl https://api.stripe.com/v1/balance \`
+
+`2  -u "sk_test_51OTOAtAYQqs0PiLqH0iSbATAl1Lbetx6LbiKRNyIvH73NStc3f8hMQrXoPihPWrjHDgEVnCmVnQYF7G9pOLZr6Wp00aUaREppH:"`
+## What responses you can get
+In the API response you can view the balance state of the authenticated account.
+
+The example of the **successful response**:
+
+`{`
+ 
+`"available": [`
+  
+`{`
+  
+ `"amount": -88551822,`
+   
+`"currency": "ullamco cillum",`
+   
+`"source_types": {`
+    
+`"bank_account": -14779924,`
+    
+`"card": 68239090,`
+    
+`"fpx": 12003315`
+   
+`}`
+  
+`},`
+  
+`{`
+  
+ `"amount": 75436677,`
+   
+`"currency": "in qui exercitation voluptate",`
+  
+ `"source_types": {`
+   
+ `"bank_account": 76475850,`
+    
+`"card": -45296112,`
+    
+`"fpx": 4754805`
+  
+ `}`
+  
+`}`
+
+ `],`
+ 
+`"livemode": true,`
+ 
+`"object": "balance",`
+ 
+`"pending": [`
+ 
+ `{`
+   
+`"amount": -9369851,`
+  
+ `"currency": "do nostrud deserunt exercitation",`
+   
+`"source_types": {`
+    
+`"bank_account": -34952097,`
+    
+`"card": -51844425,`
+   
+ `"fpx": -31214570`
+   
+`}`
+  
+`},`
+ 
+ `{`
+   
+`"amount": -39530612,`
+   
+`"currency": "consectetur",`
+  
+ `"source_types": {`
+   
+ `"bank_account": 71213802,`
+   
+ `"card": -954015,`
+   
+ `"fpx": -61437910`
+   
+`}`
+ 
+ `}`
+ 
+`],`
+ 
+`"connect_reserved": [`
+  
+`{`
+  
+ `"amount": 71487480,`
+  
+ `"currency": "minim ullamco i",`
+  
+ `"source_types": {`
+   
+ `"bank_account": 70475442,`
+  
+  `"card": 61702386,`
+  
+  `"fpx": 37559047`
+  
+ `}`
+ 
+ `},`
+ 
+ `{`
+  
+ `"amount": -32435879,`
+  
+ `"currency": "aliquip reprehenderit aute",`
+  
+ `"source_types": {`
+   
+ `"bank_account": 49434256,`
+   
+ `"card": 66354342,`
+   
+ `"fpx": -86410660`
+  
+ `}`
+ 
+ `}`
+
+ `],`
+ 
+`"instant_available": [`
+ 
+ `{`
+  
+ `"amount": 95426149,`
+  
+ `"currency": "id irure in consequat quis",`
+   
+`"source_types": {`
+   
+ `"bank_account": -69576702,`
+    
+`"card": 38087639,`
+   
+ `"fpx": 18818106`
+  
+ `}`
+ 
+ `},`
+ 
+ `{`
+  
+ `"amount": 12817045,`
+  
+ `"currency": "mollit Duis occaecat",`
+   
+`"source_types": {`
+    
+`"bank_account": 45969211,`
+    
+`"card": -2494554,`
+    
+`"fpx": 11780788`
+  
+ `}`
+ 
+ `}`
+
+ `],`
+ 
+`"issuing": {`
+  
+`"available": [`
+   
+`{`
+   
+ `"amount": -28046428,`
+   
+ `"currency": "dolor",`
+   
+ `"source_types": {`
+   
+  `"bank_account": 86604445,`
+   
+  `"card": 54579303,`
+    
+ `"fpx": -30971311`
+   
+ `}`
+ 
+  `},`
+ 
+  `{`
+  
+  `"amount": 98937310,`
+ 
+   `"currency": "fugiat nostrud",`
+  
+  `"source_types": {`
+   
+  `"bank_account": -5929238,`
+    
+ `"card": -15641764,`
+   
+  `"fpx": -10200105`
+  
+  `}`
+   `}`
