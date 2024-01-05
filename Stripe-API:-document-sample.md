@@ -276,6 +276,7 @@ The example of the **successful response**:
    `}`
 
 The example of the **error response**:
+
 **Status code: 500**
 
 `{`
