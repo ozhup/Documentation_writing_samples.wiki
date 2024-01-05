@@ -274,3 +274,109 @@ The example of the **successful response**:
   
   `}`
    `}`
+
+The example of the **error response**:
+**Status code: 500**
+
+`{`
+ 
+`"error": {`
+ 
+ `"type": "authentication_error",`
+  
+`"charge": "eiusmod adipisicing sunt",`
+  
+`"code": "cillum velit sed",`
+ 
+ `"decline_code": "sit nulla ipsum",`
+ 
+ `"doc_url": "sed dolor ullamco",`
+  
+`"message": "dolor esse enim",`
+  
+`"param": "labor",`
+  
+`"payment_intent": {`
+  
+ `"amount": 99195018,`
+  
+ `"capture_method": "manual",`
+  
+ `"confirmation_method": "manual",`
+  
+ `"created": -72111949,`
+   
+`"currency": "sed et ea reprehenderit ex",`
+   
+`"id": "sed",`
+   
+`"livemode": false,`
+   
+`"object": "payment_intent",`
+   
+`"payment_method_types": [`
+   
+ `"in ut occaecat laboris eu",`
+   
+ `"Lorem aute id adipisicing"`
+   
+`],`
+   
+`"status": "succeeded",`
+   
+`"amount_capturable": 47687871,`
+   
+`"amount_received": -90027746,`
+   
+`"application": "dolor fugiat ad",`
+   
+`"application_fee_amount": 12693473,`
+   
+`"canceled_at": -47346623,`
+   
+`"cancellation_reason": "requested_by_customer",`
+   
+`"charges": {`
+    
+`"data": [`
+    
+ `{`
+    
+  `"amount": 56663983,`
+      
+`"amount_captured": 89296541,`
+      
+`"amount_refunded": -51117229,`
+      
+`"billing_details": {`
+      
+ `"value": "<Error: Too many levels of nesting to fake this schema>"`
+      
+`},`
+      
+`"captured": false,`
+     
+ `"created": -68291089,`
+      
+`"currency": "sint in",`
+      
+`"disputed": true,`
+     
+ `"id": "aliquip reprehenderit ad",`
+     
+ `"livemode": false,`
+     
+ `"metadata": {},`
+      
+`"object": "charge",`
+      
+`"paid": false,`
+    
+  `"refunded": true,`
+     
+ `"refunds": {`
+       
+`"data": {`
+       
+ `"value": "<Error: Too many levels of nesting to fake this schema>"`
+       `}`
