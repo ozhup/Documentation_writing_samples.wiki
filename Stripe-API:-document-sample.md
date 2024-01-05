@@ -39,5 +39,18 @@ The **Balance** functionality allows users to:
 The available and pending amounts for each currency are broken down further by payment source types.
 # Send requests and receive responses
 ## What requests you can send
+**To view the Stripe balance**, send the following request:
+
+Method: `GET`
+
+Endpoint: `/v1/balance`
+
+Parameters:
+`available` (array of objects) — available funds that you can transfer or pay out automatically by Stripe.
+`pending` (array of objects) — funds that aren’t available in the balance yet.
+`object` (string) — the type of the object.
+`instant`_available (nullable array of objects) — funds that you can pay out using Instant Payouts.
+`issuing` (nullable object) — funds that you can spend on your Issue card.
+`livemode` (boolean) — has the value `true` if the object exists in live mode or the value `false` if the object exists in test mode..
 ## What responses you can get
 
