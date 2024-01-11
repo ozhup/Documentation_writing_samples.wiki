@@ -35,9 +35,9 @@ You can authenticate your request by using the Stripe [API keys](https://stripe.
 1. If you need to use the **Publishable** or the **Restricted** key, click the corresponding link to copy it.
 # Investigate the functionality
 The **Balance** functionality allows users to:
-* View the Stripe balance
+* View the Stripe balance.
 * Retrieve the Stripe balance and transaction history (charges, payouts, and so on).
-The available and pending amounts for each currency are broken down further by payment source types.
+The available and pending amounts for each currency are divided by payment source type.
 # Send requests and receive responses
 ## What requests you can send
 **To view the Stripe balance**, send the following request:
@@ -64,7 +64,7 @@ For example:
 
 `2  -u "sk_test_51OTOAtAYQqs0PiLqH0iSbATAl1Lbetx6LbiKRNyIvH73NStc3f8hMQrXoPihPWrjHDgEVnCmVnQYF7G9pOLZr6Wp00aUaREppH:"`
 ## What responses you can get
-In the API response you can view the balance state of the authenticated account.
+In the API response, you can view the balance state of the authenticated account.
 
 The example of the **successful response**:
 
