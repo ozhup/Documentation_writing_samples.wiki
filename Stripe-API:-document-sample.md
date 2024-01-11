@@ -29,10 +29,10 @@ Note: You can begin using your Stripe account in the test mode as soon as you cr
 You can authenticate your request by using the Stripe [API keys](https://stripe.com/docs/keys). To get your key:
 1. Go to the [Stripe Dashboard](https://stripe.com/login?redirect=/account/apikeys)
 1. Type **API keys** in the search field at the top of the window. 
-1. Select **Developers > API keys**. The **API keys** page opens and you gain access to a **Publishable**, **Secret**, or **Restricted** key.  
+1. Select **Developers > API keys**. The **API keys** page opens, and you gain access to the **Publishable**, **Secret**, or **Restricted** key.  
 1. Choose the appropriate key by using the recommendation from the Stripe [API keys documentation](https://stripe.com/docs/keys).
-1. If you need to use the **Secret key**, select the **Reveal the key** button and click on the link to copy it.
-1. If you need to use the **Publishable** or the **Restricted** key, click on the corresponding link to copy it.
+1. If you need to use the **Secret key**, select the **Reveal the key** button and click the link to copy it.
+1. If you need to use the **Publishable** or the **Restricted** key, click the corresponding link to copy it.
 # Investigate the functionality
 The **Balance** functionality allows users to:
 * View the Stripe balance
