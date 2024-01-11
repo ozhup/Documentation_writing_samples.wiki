@@ -1,1 +1,1 @@
-This document provides  general overview of SwaggerHub — an integrated API design and documentation platform.
+This document sample provides  general overview of SwaggerHub — an integrated API design and documentation platform.
