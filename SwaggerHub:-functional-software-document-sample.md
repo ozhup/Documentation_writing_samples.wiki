@@ -13,5 +13,10 @@ You free trial account is created. After the trial period ends, if you do not ch
 To access your account, log in with your email, GitHub, Google, or Microsoft account credentials. If your organization have a corporate account, log in with your corporate email. The system will recognize it and redirect you to the appropriate space automatically.
 
 # Overview of the MyHub screen
+As you logged in, you can see the MyHub screen. On this space, you can view and operate your own APIs and the APIs you have access to. 
+
+The MyHub screen consists of the following:
+![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/e51eff80-8976-43bf-a94d-0e691b61a15d)
+
 
 # Overview of basic operations
