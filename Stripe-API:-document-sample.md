@@ -21,7 +21,7 @@ _Note:_ The Stripe API doesn’t support bulk updates. You can work on only one 
 # Sign in to your Stripe account
 To start using the Stripe API, you need to create or sign in to your account:
 * If you don't have an account yet, open the [Stripe](https://stripe.com/en-gb-us) website and select the **Sign in** button in the upper-right corner. Then point out your email and password in the corresponding fields and follow further instructions.
-* If you already have your account, select the **Log in** button in the upper-left corner of the Stripe website.
+* If you already have your account, select the **Log in** button in the upper-left corner of the [Stripe](https://stripe.com/en-gb-us) website.
 
 Note: You can begin using your Stripe account in test mode as soon as you create it. In test mode, you can simulate all of Stripe’s features without moving real money. To accept real payments, you need to first [activate](https://stripe.com/docs/payments/account/activate) your account.
 
