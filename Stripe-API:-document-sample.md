@@ -5,7 +5,7 @@ This document sample provides instructions on how to view and retrieve the Strip
 
 The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer) that has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
 
-In this document, you may learn how to use the Stripe API to integrate with the Retrieve balance functionality. For that purpose, you need to:
+In this document, you may learn how to use the Stripe API to integrate with the **Retrieve balance** functionality. For that purpose, you need to:
 
 * [Sign in to your Stripe account](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#sign-in-to-your-stripe-account)
 * [Get the API keys](https://github.com/ozhup/api_documentation_writing_sample/wiki/Stripe-API:-document-sample#get-the-api-keys)
@@ -19,9 +19,9 @@ _Note:_ You can use the Stripe API in test mode, which doesn’t affect your liv
 _Note:_ The Stripe API doesn’t support bulk updates. You can work on only one object per request.
 
 # Sign in to your Stripe account
-To start using the Stripe API, you need to create or sign in to your account.
-If you don't have an account yet, open the Stripe website and select the **Sign in** button in the upper-right corner. Then point out your email and password in the corresponding fields and follow further instructions.
-If you already have your account, select the Log in button in the upper-left corner of the Stripe website.
+To start using the Stripe API, you need to create or sign in to your account:
+* If you don't have an account yet, open the Stripe website and select the **Sign in** button in the upper-right corner. Then point out your email and password in the corresponding fields and follow further instructions.
+* If you already have your account, select the **Log in** button in the upper-left corner of the Stripe website.
 
 Note: You can begin using your Stripe account in test mode as soon as you create it. In test mode, you can simulate all of Stripe’s features without moving real money. To accept real payments, you need to first [activate](https://stripe.com/docs/payments/account/activate) your account.
 
