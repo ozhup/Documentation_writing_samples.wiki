@@ -1,0 +1,1 @@
+This document provides  general overview of SwaggerHub — an integrated API design and documentation platform.
