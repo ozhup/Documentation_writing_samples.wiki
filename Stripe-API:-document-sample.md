@@ -1,6 +1,6 @@
 This document sample provides instructions on how to view and retrieve the Stripe balance using the Stripe API capabilities.
 
-# What is Stripe API and how to use it to view and retrieve Stripe balance
+# How to use the Stripe API to view and retrieve Stripe balance
 [Stripe](https://stripe.com/en-gb-us) is an online payment processing and credit card processing platform for businesses of all sizes. You can integrate with its functionality by using a specific program application interface (API).
 
 The Stripe API is organized around [REST](http://en.wikipedia.org/wiki/Representational_State_Transfer) that has predictable resource-oriented URLs, accepts [form-encoded](https://en.wikipedia.org/wiki/POST_(HTTP)#Use_for_submitting_web_forms) request bodies, returns [JSON-encoded](http://www.json.org/) responses, and uses standard HTTP response codes, authentication, and verbs.
