@@ -13,17 +13,17 @@ Your free trial account has been created. After the trial period ends, if you do
 To access your account, log in with your email, GitHub, Google, or Microsoft account credentials. If your organization has a corporate account, log in with your corporate email. The system will recognize it and redirect you to the appropriate space automatically.
 
 # Overview of the MyHub screen
-As you logged in, you can see the MyHub screen. On this space, you can view and operate your own APIs and the APIs you have access to. 
+As you log in, you can see the MyHub screen. Here, you can view and operate your own APIs and the APIs you have access to. 
 
 You can see the following elements on the MyHub screen:
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/e51eff80-8976-43bf-a94d-0e691b61a15d)
-1. **Create new** — click on the plus icon near the **Create new** menu option to create new API, template, domain, or organization. Also, you can import and document an existing API.
+1. **Create new** — click the plus icon near the **Create new** menu option to create a new API, template, domain, or organization. Also, you can import and document an existing API.
 1. **MY hub** — select this option to view all the APIs you have access to as an owner or a collaborator.
 1. **Search** — select this option to search for the existing API on SwaggerHub.
 1. **Organisations** — select this option to view or create organizations. Organization unites people working collaboratively on a specific task or project.
 1. **Create API** — click on this button to create your API directly from the MY hub page.
 1. **Support buttons** —  you can get support via the **Chat with support** or the online **Help**. In the online **Help**, you can access user assistance documentation, what's new digests, Terms of Service, and the feedback form. 
-1. **Account information** — in the menu that opens, you can access your account details, organizations, and API keys for the authorisation of your API requests. Also, there is a Sign out option.
+1. **Account information** — in the menu that opens, you can access your account details, organizations, and API keys for the authorization of your API requests. Also, there is the Sign out option.
   
 
 
