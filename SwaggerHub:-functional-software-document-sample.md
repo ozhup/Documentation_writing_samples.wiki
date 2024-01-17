@@ -1,7 +1,7 @@
 This document sample provides  general overview of SwaggerHub — an integrated API design and documentation platform.
 # What SwaggerHub is
 [SwaggerHub](https://swagger.io/tools/swaggerhub/) is an online platform where you can design your APIs by adhering to the Design First, Code Later approach. You can first lay out the resources, operations, and data modules of your API and only then integrate its business logic.
-API definitions are available in the OpenAPI (formerly known as Swagger) or AsyncAPI format. They are saved in the SwaggerHub cloud and can be synchronized with external systems like GitHub or Amazon API Gateway. You can also collaborate with your team on SwaggerHub, and maintain multiple versions of APIs as it evolves.
+API definitions are available in the OpenAPI (formerly known as Swagger) or AsyncAPI format. They are saved in the SwaggerHub cloud and can be synchronized with external systems like GitHub or Amazon API Gateway. You can also collaborate with your team on SwaggerHub and maintain multiple versions of APIs as it evolves.
 
 # How to access the SwaggerHub
 To access the SwaggerHub functionality, you need to create an account. You can start from the free trial account. To create it:
