@@ -6,7 +6,7 @@ API definitions are available in the OpenAPI (formerly known as Swagger) or Asyn
 # How to access the SwaggerHub
 To access the SwaggerHub functionality, you need to create an account. You can start from the free trial account. To create it:
 * Click on the **Try free** button in the upper-right corner of the screen.
-* Familiarize yourself with the terms and conditions and select **Start trial** if you are agree with them. 
+* Familiarize yourself with the terms and conditions and select **Start trial** if you agree with them. 
 
 You free trial account is created. After the trial period ends, if you do not choose a subscription plan your account will be automatically converted to a free account with more limited capacity.
 
