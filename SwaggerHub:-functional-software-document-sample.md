@@ -8,7 +8,7 @@ To access the SwaggerHub functionality, you need to create an account. You can s
 * Click on the **Try free** button in the upper-right corner of the screen.
 * Familiarize yourself with the terms and conditions and select **Start trial** if you agree with them. 
 
-You free trial account is created. After the trial period ends, if you do not choose a subscription plan your account will be automatically converted to a free account with more limited capacity.
+Your free trial account is created. After the trial period ends, if you do not choose a subscription plan your account will be automatically converted to a free account with more limited capacity.
 
 To access your account, log in with your email, GitHub, Google, or Microsoft account credentials. If your organization have a corporate account, log in with your corporate email. The system will recognize it and redirect you to the appropriate space automatically.
 
