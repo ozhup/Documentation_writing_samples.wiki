@@ -1,0 +1,1 @@
+This document sample describes how to document API using the SwaggerHub tool.
