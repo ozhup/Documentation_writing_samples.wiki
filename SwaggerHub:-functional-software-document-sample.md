@@ -10,7 +10,7 @@ To access the SwaggerHub functionality, you need to create an account. You can s
 
 Your free trial account has been created. After the trial period ends, if you do not choose a subscription plan your account will be automatically converted to a free account with more limited capacity.
 
-To access your account, log in with your email, GitHub, Google, or Microsoft account credentials. If your organization have a corporate account, log in with your corporate email. The system will recognize it and redirect you to the appropriate space automatically.
+To access your account, log in with your email, GitHub, Google, or Microsoft account credentials. If your organization has a corporate account, log in with your corporate email. The system will recognize it and redirect you to the appropriate space automatically.
 
 # Overview of the MyHub screen
 As you logged in, you can see the MyHub screen. On this space, you can view and operate your own APIs and the APIs you have access to. 
