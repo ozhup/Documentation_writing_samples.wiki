@@ -1,6 +1,6 @@
 This document sample explains how to use the SwaggerHub tool to write introductory API information.
 
-# How to write introductory API information using SwaggerHub
+# How to write introductory API information on SwaggerHub
 Introductory is an essential part of the API document that highlights purposes and opportunities of the specific API.  SwaggerHub provides immediate insights based on the relevant data and allows you to add the compelling introductory to the real-time document.
 ## Terms you should know
 ## Process flow
