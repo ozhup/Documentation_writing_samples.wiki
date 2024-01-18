@@ -10,14 +10,14 @@ To add the API introductory on SwaggerHub, you should make the following steps:
 1. Edit the API introductory page
 ### Create your API
 To create your API: 
-1. Click Create new in the left sidebar.
-1. Select Create new API.
+1. Click **Create new** in the left sidebar.
+1. Select **Create new API**.
 1. Fill in the fields* of the dialog window that opens. 
-1. Click the Select API button. 
+1. Click the **Create API** button. 
 
 You newly created API appears in the MyHub space.
 
-*Note: Some options are unavailable for the free plan users. For more information, read the detailed description of the fields on the Creating new API page.
+*_Note_: Some options are unavailable for the free plan users. For more information, read the detailed description of the fields on the Creating new API page.
 
 Select 
 ### Create the API introductory page
