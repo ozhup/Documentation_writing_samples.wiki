@@ -5,16 +5,18 @@ Introductory is an essential part of the API document that highlights purposes a
 ## Terms you should know
 ## Process flow
 To add the API introductory on SwaggerHub, you should make the following steps:
-Create your API
-Create the API introductory page
-Edit the API introductory page
+1. Create your API
+1. Create the API introductory page
+1. Edit the API introductory page
 ### Create your API
 To create your API: 
 1. Click Create new in the left sidebar.
 1. Select Create new API.
 1. Fill in the fields of the dialog window that opens. 
+
 Note: Some options are unavailable for the free plan users. For more information, read the detailed description of the fields on the Creating new API page.
 1. Click the Select API button. 
+
 You newly created API appears in the MyHub space.
 
 
