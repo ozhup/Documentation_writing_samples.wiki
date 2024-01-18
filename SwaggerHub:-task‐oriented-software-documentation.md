@@ -18,6 +18,6 @@ To create your API:
 
 You newly created API appears in the **MyHub** space.
 
-*_Note_: Some options are unavailable for the free plan users. For more information, read the detailed description of the fields on the[Creating new API](https://support.smartbear.com/swaggerhub/docs/en/manage-apis/creating-a-new-api.html) page. 
+*_Note_: Some options are unavailable for the free plan users. For more information, read the detailed description of the fields on the [Creating new API](https://support.smartbear.com/swaggerhub/docs/en/manage-apis/creating-a-new-api.html) page. 
 ### Create the API introductory page
 ### Edit the API introductory page
