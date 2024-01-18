@@ -24,6 +24,7 @@ To create the API introductory page, you need to open the API in the editorial m
 1. Go to the **My Hub** space. 
 1. Click the needed API.
 1. In the dialog window that opens, select **Open**.
+![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/eed969bb-f81b-4193-bfc2-24cc79591794)
 
 Your API is loaded in the editorial mode.
 ### Edit the API introductory page
