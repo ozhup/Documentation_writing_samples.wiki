@@ -23,8 +23,7 @@ Once you have created your API, the system opens it automatically in the editori
 To create the API introductory page, you need to open the API in the editorial mode. The system redirects you to the editorial tool automatically once you create your API. To go back to the tool aftertime:
 1. Go to the **My Hub** space. 
 1. Click the needed API.
+1. In the dialog window that opens, select **Open**.
 
 Your API is loaded in the editorial mode.
-In the dialog window that opens, select Open.
-
 ### Edit the API introductory page
