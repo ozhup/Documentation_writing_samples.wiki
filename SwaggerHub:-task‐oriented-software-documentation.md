@@ -16,8 +16,8 @@ To create your API:
 1. Click the **Create API** button. 
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/ecbcd269-89a1-442f-a169-36add8eab13e)
 
-You newly created API appears in the MyHub space.
+You newly created API appears in the **MyHub** space.
 
-*_Note_: Some options are unavailable for the free plan users. For more information, read the detailed description of the fields on the Creating new API page. 
+*_Note_: Some options are unavailable for the free plan users. For more information, read the detailed description of the fields on the[Creating new API](https://support.smartbear.com/swaggerhub/docs/en/manage-apis/creating-a-new-api.html) page. 
 ### Create the API introductory page
 ### Edit the API introductory page
