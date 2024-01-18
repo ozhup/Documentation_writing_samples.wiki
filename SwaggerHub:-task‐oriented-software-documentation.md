@@ -27,4 +27,5 @@ To create the API introductory page, you need to open the API in the editorial m
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/eed969bb-f81b-4193-bfc2-24cc79591794)
 
 Your API is loaded in the editorial mode.
+![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/76e25b39-9391-40a8-b2c0-3b8e28d39d2b)
 ### Edit the API introductory page
