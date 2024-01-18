@@ -16,8 +16,15 @@ To create your API:
 1. Click the **Create API** button. 
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/ecbcd269-89a1-442f-a169-36add8eab13e)
 
-You newly created API appears in the **MyHub** space.
+Once you have created your API, the system opens it automatically in the editorial mode. Also, you can access and edit your newly created API in the **MyHub** space.
 
 *_Note_: Some options are unavailable for the free plan users. For more information, read the detailed description of the fields on the [Creating new API](https://support.smartbear.com/swaggerhub/docs/en/manage-apis/creating-a-new-api.html) page. 
-### Create the API introductory page
+### Open the editorial tool
+To create the API introductory page, you need to open the API in the editorial mode. The system redirects you to the editorial tool automatically once you create your API. To go back to the tool aftertime:
+1. Go to the **My Hub** space. 
+1. Click the needed API.
+
+Your API is loaded in the editorial mode.
+In the dialog window that opens, select Open.
+
 ### Edit the API introductory page
