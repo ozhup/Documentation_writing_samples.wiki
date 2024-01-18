@@ -14,6 +14,7 @@ To create your API:
 1. Select **Create new API**.
 1. Fill in the fields* of the dialog window that opens. 
 1. Click the **Create API** button. 
+![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/ecbcd269-89a1-442f-a169-36add8eab13e)
 
 You newly created API appears in the MyHub space.
 
