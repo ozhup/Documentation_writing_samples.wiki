@@ -50,12 +50,12 @@ You can edit the code to change the following information:
 
   C. General overview 
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/55d6f48a-94bd-427d-8ce7-61d562745f07)
-* Paths and operations. In this part, you should:
+* Paths and operations. In this part, you should specify:
 
-  A. Specify what operations your API supports and describe these operations
+  A. What operations your API supports and describe these operations
 
-  B. Define the paths to access these parts of the API
+  B. Paths to access these parts of the API
 
-  C. Point out the tags for these paths
+  C. Tags for these paths
 * Parameters
 * API Responses
