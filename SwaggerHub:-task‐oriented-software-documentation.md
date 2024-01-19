@@ -40,5 +40,5 @@ To edit the API information page:
 1. Click the **Hide navigation** button
  ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/41e2f33f-4b44-4f56-92c0-8cb0dee79ce1).
 1. Select **Info** from the left sidebar.
-
+You may see the Info page divided into two parts. On the left-hand side, there is an editor displaying the API categories and their corresponding values. On the right-hand side, there is a preview of the API documentation.
 
