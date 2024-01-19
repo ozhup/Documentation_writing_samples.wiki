@@ -52,9 +52,9 @@ You can edit the code to change the following information:
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/55d6f48a-94bd-427d-8ce7-61d562745f07)
 * Paths and operations. In this part, you should specify:
 
-  D. What operations your API supports and describe these operations
+  D. What operations your API supports
 
-  E. Descriptions of operations
+  E. Descriptions of the operations
 
   F. Paths to access these parts of the API
 
