@@ -42,9 +42,9 @@ You may see the Info page divided into two parts. On the left-hand side, there i
 The specific parts of the code on the left-side part corresponds to the related fields of the document on the right-side part.  
 
 You can edit the code to change the following information: 
-1. Introductory information. The introductory part of the document includes information about the server(s) on which the API is stored (A), the name and the versioning (B), general overview (C).
+* 1. Introductory information. The introductory part of the document includes information about the server(s) on which the API is stored (A), the name and the versioning (B), general overview (C).
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/55d6f48a-94bd-427d-8ce7-61d562745f07)
 
-1. Paths and operations
-1. Parameters
-1. API Responses
+* 1. Paths and operations
+* 1. Parameters
+* 1. API Responses
