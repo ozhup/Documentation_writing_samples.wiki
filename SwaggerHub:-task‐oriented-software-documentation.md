@@ -54,9 +54,9 @@ You can edit the code to change the following information:
 
   D. What operations your API supports (GET, SET, POST, DELETE, etc.)
 
-  E. Descriptions of the operations
+  E. Paths to access these parts of the API (/path)
 
-  F. Paths to access these parts of the API (/path)
-![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/f2219f81-0c88-4eea-8b29-f7c097885bcf)
+  F. Descriptions of the operations
+![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/971998a9-afaa-4ca3-ac41-c9139d851c51)
 * Parameters
 * API Responses
