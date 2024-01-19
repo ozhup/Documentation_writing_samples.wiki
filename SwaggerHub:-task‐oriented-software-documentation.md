@@ -33,7 +33,6 @@ To create the API introductory page, you need to open the API in the editorial m
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/eed969bb-f81b-4193-bfc2-24cc79591794)
 
 Your API is loaded in the editorial mode.
-![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/76e25b39-9391-40a8-b2c0-3b8e28d39d2b)
 ### Edit the API information page
 To edit the API information page:
 
@@ -41,4 +40,4 @@ To edit the API information page:
  ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/41e2f33f-4b44-4f56-92c0-8cb0dee79ce1).
 1. Select **Info** from the left sidebar.
 You may see the Info page divided into two parts. On the left-hand side, there is an editor displaying the API categories and their corresponding values. On the right-hand side, there is a preview of the API documentation.
-
+![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/76e25b39-9391-40a8-b2c0-3b8e28d39d2b)
