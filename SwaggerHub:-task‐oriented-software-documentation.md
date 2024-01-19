@@ -58,5 +58,11 @@ You can edit the code to change the following information:
 
   F. Descriptions of the operations
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/971998a9-afaa-4ca3-ac41-c9139d851c51)
-* Parameters
+* Parameters. For each operation, you should describe the parameters by adding the following information:
+
+  H. Name of the parameter and its description
+
+  J. Schema
+![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/60545470-d3a7-4238-80a1-d0e630e54211)
+
 * API Responses
