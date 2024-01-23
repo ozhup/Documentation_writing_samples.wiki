@@ -14,6 +14,7 @@ To add the API introductory on SwaggerHub, you should make the following steps:
 1. Create your API
 1. Create the API introductory page
 1. Edit the API information page
+1. Export the API documentation
 ### Create your API
 To create your API: 
 1. Click **Create new** in the left sidebar.
@@ -75,4 +76,8 @@ You can edit the code to change the following information:
  
   L. Example
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/1680d92c-f5b6-4044-bd01-452fe4238664)
-
+## Export the API documentation
+As soon as the your API documentation is ready, you can generate the link to share with the users or collaborators. To do so, you need to:
+1. Select the Share and collaborate button in the upper-right corner.
+1. In the dialog window that opens, copy the API documentation link.
+![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/8fa7f61a-e26f-4c8d-afaf-0af89c1b09a0)
