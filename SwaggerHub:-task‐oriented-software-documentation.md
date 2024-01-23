@@ -3,12 +3,9 @@ This document sample explains how to use the SwaggerHub tool to write the API do
 # How to write API documents on SwaggerHub
 API document highlights purposes and opportunities of the API, as well specifies how to use it effectively.  SwaggerHub provides immediate insights based on the relevant data and allows you to create a detailed and helpful documentation in real time.
 ## Terms you should know
-API '
-API requests
-API responses
-API parameters
-## Useful links
+**API** [(Application programming interface)](https://en.wikipedia.org/wiki/API) is a way for two or more computer programs or components to communicate with each other.
 
+**API documentation** is a set of instructions describing how to use the particular API and its services for a specific end. It usually contains code examples, tutorials, and details about the functions, classes and return types.
 ## Process flow
 To add the API introductory on SwaggerHub, you should make the following steps:
 1. Create your API
