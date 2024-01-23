@@ -66,9 +66,13 @@ You can edit the code to change the following information:
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/60545470-d3a7-4238-80a1-d0e630e54211)
 
 * API Responses. To describe the response the API returns, point out the following data for each operation:
- I. Code and description of the response
- J. Content
- K. Schema 
- L. Example
+ 
+I. Code and description of the response
+ 
+J. Content
+ 
+K. Schema 
+ 
+L. Example
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/1680d92c-f5b6-4044-bd01-452fe4238664)
 
