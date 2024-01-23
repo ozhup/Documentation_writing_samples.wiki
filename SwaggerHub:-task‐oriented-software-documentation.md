@@ -42,7 +42,7 @@ You may see the Info page divided into two parts. On the left-hand side, there i
 The specific parts of the code on the left-side part corresponds to the related fields of the document on the right-side part.  
 
 You can edit the code to change the following information: 
-* Introductory information. The introductory part of the document includes:
+* **Introductory information**. The introductory part of the document includes:
 
   A. Information about the server(s) on which the API is stored
 
@@ -50,7 +50,7 @@ You can edit the code to change the following information:
 
   C. General overview 
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/55d6f48a-94bd-427d-8ce7-61d562745f07)
-* Paths and operations. In this part, you should specify:
+* **Paths and operations**. In this part, you should specify:
 
   D. What operations your API supports (GET, SET, POST, DELETE, etc.)
 
@@ -58,21 +58,21 @@ You can edit the code to change the following information:
 
   F. Descriptions of the operations
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/971998a9-afaa-4ca3-ac41-c9139d851c51)
-* Parameters. For each operation, you should describe the parameters by adding the following information:
+* **Parameters**. For each operation, you should describe the parameters by adding the following information:
 
   G. Name of the parameter and its description
 
   H. Schema
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/60545470-d3a7-4238-80a1-d0e630e54211)
 
-* API Responses. To describe the response the API returns, point out the following data for each operation:
+* **API Responses**. To describe the response the API returns, point out the following data for each operation:
  
-I. Code and description of the response
+  I. Code and description of the response
  
-J. Content
+  J. Content
  
-K. Schema 
+  K. Schema 
  
-L. Example
+  L. Example
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/1680d92c-f5b6-4044-bd01-452fe4238664)
 
