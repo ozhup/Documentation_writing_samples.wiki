@@ -11,7 +11,7 @@ To add the API introductory on SwaggerHub, you should make the following steps:
 1. [Create your API](https://github.com/ozhup/api_documentation_writing_sample/wiki/SwaggerHub:-task%E2%80%90oriented-software-documentation#create-your-api)
 1. [Open the editorial tool](https://github.com/ozhup/api_documentation_writing_sample/wiki/SwaggerHub:-task%E2%80%90oriented-software-documentation#open-the-editorial-tool)
 1. [Edit the API information page](https://github.com/ozhup/api_documentation_writing_sample/wiki/SwaggerHub:-task%E2%80%90oriented-software-documentation#edit-the-api-information-page)
-1. Export the API documentation
+1. [Export documentation](https://github.com/ozhup/api_documentation_writing_sample/wiki/SwaggerHub:-task%E2%80%90oriented-software-documentation#export-the-api-documentation)
 ### Create your API
 To create your API: 
 1. Click **Create new** in the left sidebar.
@@ -73,7 +73,7 @@ You can edit the code to change the following information:
  
   L. Example
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/1680d92c-f5b6-4044-bd01-452fe4238664)
-## Export the API documentation
+### Export the API documentation
 As soon as your API documentation is ready, you can generate the link to share with the users or collaborators. To do so, you need to:
 1. Select the **Share and collaborate** button in the upper-right corner.
 1. In the dialog window that opens, copy the API documentation link.
