@@ -1,11 +1,11 @@
 This document sample explains how to use the SwaggerHub tool to write the API documentation.
 
 # How to write API documents on SwaggerHub
-To ensure the effective use of the API, the understandable and data-driven document is needed. SwaggerHub provides immediate insights based on the relevant data and allows you to create a detailed and helpful documentation in real time.
+To ensure the effective use of the API, an understandable and data-driven document is needed. SwaggerHub provides immediate insights based on the relevant data and allows you to create detailed and helpful documentation in real-time.
 ## Terms you should know
 **API** [(Application programming interface)](https://en.wikipedia.org/wiki/API) is a way for two or more computer programs or components to communicate with each other.
 
-**API documentation** is a set of instructions describing how to use the particular API and its services for a specific end. It usually contains code examples, tutorials, and details about the functions, classes and return types.
+**API documentation** is a set of instructions describing how to use the particular API and its services for a specific end. It usually contains code examples, tutorials, and details about the functions, classes, and return types.
 ## Process flow
 To add the API introductory on SwaggerHub, you should make the following steps:
 1. Create your API
@@ -20,11 +20,11 @@ To create your API:
 1. Click the **Create API** button. 
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/ecbcd269-89a1-442f-a169-36add8eab13e)
 
-Once you have created your API, the system opens it automatically in the editorial mode. Also, you can access and edit your newly created API in the **MyHub** space.
+Once you have created your API, the system opens it automatically in editorial mode. Also, you can access and edit your newly created API in the **MyHub** space.
 
 *_Note_: Some options are unavailable for the free plan users. For more information, read the detailed description of the fields on the [Creating new API](https://support.smartbear.com/swaggerhub/docs/en/manage-apis/creating-a-new-api.html) page. 
 ### Open the editorial tool
-To create the API introductory page, you need to open the API in the editorial mode. The system redirects you to the editorial tool automatically once you create your API. To go back to the tool aftertime:
+To create the API introductory page, you need to open the API in the editorial mode. The system redirects you to the editorial tool automatically once you create your API. To go back to the tool:
 1. Go to the **My Hub** space. 
 1. Click the needed API.
 1. In the dialog window that opens, select **Open**.
@@ -44,7 +44,7 @@ You can edit the code to change the following information:
 
   A. Information about the server(s) on which the API is stored
 
-  B. The name and the versioning
+  B. Name and the versioning
 
   C. General overview 
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/55d6f48a-94bd-427d-8ce7-61d562745f07)
@@ -74,7 +74,7 @@ You can edit the code to change the following information:
   L. Example
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/1680d92c-f5b6-4044-bd01-452fe4238664)
 ## Export the API documentation
-As soon as the your API documentation is ready, you can generate the link to share with the users or collaborators. To do so, you need to:
-1. Select the Share and collaborate button in the upper-right corner.
+As soon as your API documentation is ready, you can generate the link to share with the users or collaborators. To do so, you need to:
+1. Select the **Share and collaborate** button in the upper-right corner.
 1. In the dialog window that opens, copy the API documentation link.
 ![image](https://github.com/ozhup/api_documentation_writing_sample/assets/140613069/8fa7f61a-e26f-4c8d-afaf-0af89c1b09a0)
