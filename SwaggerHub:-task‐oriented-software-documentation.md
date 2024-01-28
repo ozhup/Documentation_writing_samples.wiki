@@ -8,7 +8,7 @@ To ensure the effective use of the API, an understandable and data-driven docume
 **API documentation** is a set of instructions describing how to use the particular API and its services for a specific end. It usually contains code examples, tutorials, and details about the functions, classes, and return types.
 ## Process flow
 To add the API introductory on SwaggerHub, you should make the following steps:
-1. Create your API
+1. [Create your API](https://github.com/ozhup/api_documentation_writing_sample/wiki/SwaggerHub:-task%E2%80%90oriented-software-documentation#create-your-api)
 1. Create the API introductory page
 1. Edit the API information page
 1. Export the API documentation
