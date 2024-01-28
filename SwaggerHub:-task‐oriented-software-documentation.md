@@ -10,7 +10,7 @@ To ensure the effective use of the API, an understandable and data-driven docume
 To add the API introductory on SwaggerHub, you should make the following steps:
 1. [Create your API](https://github.com/ozhup/api_documentation_writing_sample/wiki/SwaggerHub:-task%E2%80%90oriented-software-documentation#create-your-api)
 1. [Open the editorial tool](https://github.com/ozhup/api_documentation_writing_sample/wiki/SwaggerHub:-task%E2%80%90oriented-software-documentation#open-the-editorial-tool)
-1. Edit the API information page
+1. [Edit the API information page](https://github.com/ozhup/api_documentation_writing_sample/wiki/SwaggerHub:-task%E2%80%90oriented-software-documentation#edit-the-api-information-page)
 1. Export the API documentation
 ### Create your API
 To create your API: 
