@@ -1,4 +1,5 @@
 On this page, you may see the examples of process and structure graphics.
+*Icons are created by [Iconixar](https://www.flaticon.com/ru/free-icons/)
 
 # Knowledge base management
 
