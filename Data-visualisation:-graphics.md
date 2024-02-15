@@ -6,7 +6,7 @@ On this page, you may see the examples of process and structure graphics.
 
 # Implementation roadmap
 
-![Roadmap](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/dbb28779-a0ad-487e-8022-fc522d878d3a)
+![Roadmap](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/1cac5828-5280-4ae9-9fe6-a2f2173213b7)
 
 # Knowledge base structure
 
