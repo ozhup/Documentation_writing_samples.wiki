@@ -1,10 +1,18 @@
 On this page, you may see the examples of process and structure graphics.
 
-![Kn_base_mng](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/84ed7c24-0ff2-4430-a9bc-0ee7dda701a3)
+# Knowledge base management
 
-![Roadmap](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/1f28cd01-c010-40be-8ec3-8dd4beb25ce1)
+![Kn_base_mng](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/dc4c9a38-f25e-40dd-a88b-5d3e6dbbb2d0)
 
-![Kn_base_structure](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/773447b7-837a-4923-91ec-ec6ff3f1040e)
+# Implementation roadmap
+
+![Roadmap](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/dbb28779-a0ad-487e-8022-fc522d878d3a)
+
+# Knowledge base structure
+
+![Kn_base_structure](https://github.com/ozhup/Documentation_writing_samples/assets/140613069/6fb383f9-4982-4806-95b4-2f8066c66ce0)
+
+
 
 
 
