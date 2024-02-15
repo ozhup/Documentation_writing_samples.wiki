@@ -1,1 +1,0 @@
-On this page, you may see the examples of process graphics.
