@@ -1,8 +1,8 @@
 Welcome!
 This is a portfolio of Oleksandra Zhupynska, an experienced Technical Communicator transforming complex ideas into clear and helpful content.
 
-Inside, you may find some examples of my documents and assess how I visualise data. Gradually, I am going to supplement this collection with the new cool samples. So stay tuned!
+Inside, you can see some examples of my documents as well as understand how I visualise data. I plan to gradually supplement this collection with fresh cool samples. So, stay tuned!
 
-If you have any questions, please reach out via email.
-Also, we can have a talk in LinkedIn or Facebook.
+If you have any questions, please reach out via [email](mailto: valzhup@gmail.com).
+Also, we can have a talk on [LinkedIn](https://www.linkedin.com/in/oleksandra-zhupynska-4bbb491a7/).
 
