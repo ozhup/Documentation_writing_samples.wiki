@@ -5,6 +5,7 @@ Inside, you may see some examples of my documents and understand how I visualize
 
 If you have any questions, please reach out via [email](mailto:valzhup@gmail.com).
 Also, we can have a talk on [LinkedIn](https://www.linkedin.com/in/oleksandra-zhupynska-4bbb491a7/).
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -60,5 +61,3 @@ Also, we can have a talk on [LinkedIn](https://www.linkedin.com/in/oleksandra-zh
         <a href="https://www.example1.com" class="box box1">Website 1</a>
         <a href="https://www.example2.com" class="box box2">Website 2</a>
   
-`
-
