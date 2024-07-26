@@ -5,7 +5,7 @@ Inside, you may see some examples of my documents and understand how I visualize
 
 If you have any questions, please reach out via [email](mailto:valzhup@gmail.com).
 Also, we can have a talk on [LinkedIn](https://www.linkedin.com/in/oleksandra-zhupynska-4bbb491a7/).
-`<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
