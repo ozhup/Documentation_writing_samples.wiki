@@ -98,7 +98,7 @@ The result expression is configured.
 To determine the number of success rows, configure the **Row Count** component as follows:
 
 1. Drag the **Row Count** component onto the canvas.
-2. Connect the output of **Extend** to the input of **Row Count**.
+2. Connect the output of **Extend** to the input of **Row Count** using the blue circle for regular outputs (use the red circle for error outputs).
 3. Select **Row Count** and set the **Variable** property to `@Success`.
 
 The **Row Count** component is configured.
