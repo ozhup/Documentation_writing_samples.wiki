@@ -7,6 +7,7 @@
 | **Created Date** | October 12, 2026 |
 | **Author** | Oleksandra Zhupynska |
 | **Status** | Active |
+| **Category** | Integration Guide |
 
 ## Revision History
 
